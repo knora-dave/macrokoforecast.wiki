@@ -1,6 +1,3 @@
-Welcome to the macrokoforecast wiki!
-
-
 # 레퍼런스 정리 
 
 
