@@ -1,21 +1,4 @@
-<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.0 Transitional//EN">
-<html>
-<head>
-	
-	<title></title>
-	<meta name="generator" content="LibreOffice 6.4.7.2 (Linux)"/>
-	<style type="text/css">
-		@page { size: 21cm 29.7cm; margin: 2cm }
-		th p { font-weight: bold; text-align: center; background: transparent }
-		td p { background: transparent }
-		p { margin-bottom: 0.25cm; line-height: 115%; background: transparent }
-		code.western { font-family: "Liberation Mono", monospace }
-		code.cjk { font-family: "Noto Sans Mono CJK SC", monospace }
-		code.ctl { font-family: "Liberation Mono", monospace }
-		a:link { color: #000080; so-language: zxx; text-decoration: underline }
-		a:visited { color: #800000; so-language: zxx; text-decoration: underline }
-	</style>
-</head>
+
 <body lang="en-US" link="#000080" vlink="#800000" dir="ltr"><p style="margin-bottom: 0cm; line-height: 100%">
 <b>Models</b></p>
 <p style="margin-bottom: 0cm; line-height: 100%"><a href="https://huggingface.co/nreimers/MiniLM-L6-H384-uncased">https://huggingface.co/nreimers/MiniLM-L6-H384-uncased</a></p>
@@ -303,4 +286,4 @@ person to use and admin currently.
 
 </p>
 </body>
-</html> 
+</html>�
